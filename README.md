@@ -2,7 +2,7 @@
 
 ## Fitur
 
-- **Manajemen Tema** → Tambah, edit, dan hapus tema.  
+- **Manajemen Tema** → Tambah dan hapus tema.  
 - **Kustomisasi Warna** → Setiap tema dapat memiliki warna unik.  
 - **Manajemen Kata Kunci** → Tambah kata kunci baru dan kaitkan dengan tema tertentu.  
 - **Pencarian Otomatis (Autocomplete)** → Memudahkan penambahan kata kunci dengan saran dari daftar yang sudah ada.  
@@ -20,7 +20,7 @@
 
 1. **Kloning Repositori**
    ```bash
-   git clone <URL_repositori_Anda>
+   git clone https://github.com/dzuhdies/kamustema
    cd <nama_folder_proyek>
    ```
 
